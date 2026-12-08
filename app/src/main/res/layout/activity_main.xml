@@ -40,7 +40,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:background="@android:color/darker_gray">
+                android:background="@color/green">
                 <ImageButton
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
@@ -48,7 +48,7 @@
                     android:id="@+id/facilities"
                     android:src="@drawable/img_btn_facilities"
                     android:contentDescription="@string/facilities"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/topic_button"
                     android:scaleType="fitCenter"/>
                 <TextView
                     android:layout_width="match_parent"
@@ -63,7 +63,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:background="@android:color/darker_gray">
+                android:background="@color/green">
                 <ImageButton
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
@@ -71,7 +71,7 @@
                     android:id="@+id/events"
                     android:src="@drawable/img_btn_events"
                     android:contentDescription="@string/events"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/topic_button"
                     android:scaleType="fitCenter"/>
                 <TextView
                     android:layout_width="match_parent"
@@ -92,7 +92,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:background="@android:color/darker_gray">
+                android:background="@color/green">
                 <ImageButton
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
@@ -100,7 +100,7 @@
                     android:id="@+id/clubs"
                     android:src="@drawable/img_btn_clubs"
                     android:contentDescription="@string/clubs"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/topic_button"
                     android:scaleType="fitCenter"/>
                 <TextView
                     android:layout_width="match_parent"
@@ -115,7 +115,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:background="@android:color/darker_gray">
+                android:background="@color/green">
                 <ImageButton
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
@@ -123,7 +123,7 @@
                     android:id="@+id/support"
                     android:src="@drawable/img_btn_support"
                     android:contentDescription="@string/support"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/topic_button"
                     android:scaleType="fitCenter"/>
                 <TextView
                     android:layout_width="match_parent"
