@@ -14,7 +14,6 @@ import androidx.core.view.WindowInsetsCompat;
 public class DetailActivity extends AppCompatActivity {
     public static final String EXTRA_TOPIC = "topic";
 
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -26,7 +25,10 @@ public class DetailActivity extends AppCompatActivity {
             return insets;
         });
 
-        int index = getIntent().getIntExtra(EXTRA_TOPIC, 0);
+        showTopic(getIntent().getIntExtra(EXTRA_TOPIC, 0));
+    }
+
+    private void showTopic(int index) {
         Resources resources = getResources();
         TextView name = findViewById(R.id.topic_name);
         TextView title = findViewById(R.id.topic_title);
