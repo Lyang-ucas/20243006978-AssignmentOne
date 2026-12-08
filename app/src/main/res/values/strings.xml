@@ -6,4 +6,6 @@
     <string name="clubs">Clubs</string>
     <string name="support">Support</string>
     <string name="clicked">%1$s clicked</string>
+    <string name="sample_title">This is a title</string>
+    <string name="sample_body">This is content</string>
 </resources>
