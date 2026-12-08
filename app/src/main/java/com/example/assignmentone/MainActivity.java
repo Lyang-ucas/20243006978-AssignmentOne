@@ -1,5 +1,6 @@
 package com.example.assignmentone;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Toast;
 
@@ -23,12 +24,15 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        findViewById(R.id.facilities).setOnClickListener(v -> showClick(R.string.facilities));
-        findViewById(R.id.events).setOnClickListener(v -> showClick(R.string.events));
-        findViewById(R.id.clubs).setOnClickListener(v -> showClick(R.string.clubs));
-        findViewById(R.id.support).setOnClickListener(v -> showClick(R.string.support));
+        findViewById(R.id.facilities).setOnClickListener(v -> openTopic(0, R.string.facilities));
+        findViewById(R.id.events).setOnClickListener(v -> openTopic(1, R.string.events));
+        findViewById(R.id.clubs).setOnClickListener(v -> openTopic(2, R.string.clubs));
+        findViewById(R.id.support).setOnClickListener(v -> openTopic(3, R.string.support));
     }
-    private void showClick(int label) {
+    private void openTopic(int index, int label) {
         Toast.makeText(this, getString(R.string.clicked, getString(label)), Toast.LENGTH_SHORT).show();
+        Intent intent = new Intent(this, DetailActivity.class);
+        intent.putExtra(DetailActivity.EXTRA_TOPIC, index);
+        startActivity(intent);
     }
 }
